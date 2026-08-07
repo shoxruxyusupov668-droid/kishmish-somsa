@@ -1,0 +1,109 @@
+[
+  {
+    "id": 6,
+    "name": "d",
+    "phone": "2",
+    "address": "",
+    "payment": "Karta",
+    "items": [
+      {
+        "name": "Mol go‘shtli",
+        "qty": 1,
+        "price": 12000
+      }
+    ],
+    "total": 12000,
+    "status": "Yangi",
+    "created_at": "07/08/2026, 20:32:15"
+  },
+  {
+    "id": 5,
+    "name": "f",
+    "phone": "f",
+    "address": "e",
+    "payment": "Karta",
+    "items": [
+      {
+        "name": "Mol go‘shtli",
+        "qty": 1,
+        "price": 12000
+      }
+    ],
+    "total": 12000,
+    "status": "Yangi",
+    "created_at": "07/08/2026, 20:31:24"
+  },
+  {
+    "id": 4,
+    "name": "f",
+    "phone": "f",
+    "address": "e",
+    "payment": "Karta",
+    "items": [
+      {
+        "name": "Mol go‘shtli",
+        "qty": 1,
+        "price": 12000
+      }
+    ],
+    "total": 12000,
+    "status": "Yangi",
+    "created_at": "07/08/2026, 20:31:24"
+  },
+  {
+    "id": 3,
+    "name": "f",
+    "phone": "f",
+    "address": "e",
+    "payment": "Karta",
+    "items": [
+      {
+        "name": "Mol go‘shtli",
+        "qty": 1,
+        "price": 12000
+      }
+    ],
+    "total": 12000,
+    "status": "Yangi",
+    "created_at": "07/08/2026, 20:31:24"
+  },
+  {
+    "id": 2,
+    "name": "Botirjon",
+    "phone": "+998944404321",
+    "address": "qoʻqon",
+    "payment": "Karta",
+    "items": [
+      {
+        "name": "Mol go‘shtli",
+        "qty": 10,
+        "price": 12000
+      },
+      {
+        "name": "Qo‘y go‘shtli",
+        "qty": 10,
+        "price": 15000
+      }
+    ],
+    "total": 270000,
+    "status": "Yetkazildi",
+    "created_at": "07/08/2026, 20:22:47"
+  },
+  {
+    "id": 1,
+    "name": "Botirjon",
+    "phone": "+998944404321",
+    "address": "qoʻqon",
+    "payment": "Naqd",
+    "items": [
+      {
+        "name": "Mol go‘shtli",
+        "qty": 1,
+        "price": 12000
+      }
+    ],
+    "total": 12000,
+    "status": "Yangi",
+    "created_at": "07/08/2026, 19:51:24"
+  }
+]
